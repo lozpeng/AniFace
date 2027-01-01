@@ -278,4 +278,7 @@ GEMINI.md
 claude.md
 **/*settings.json
 **/*settings.local.json
+model/
+data/
+*.pt
 
